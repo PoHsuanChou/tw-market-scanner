@@ -3805,7 +3805,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -17.563291139240512,
-   "flag": "disposal"
+   "flag": ""
   },
   {
    "code": "3661",
@@ -4060,7 +4060,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -10.818713450292394,
-   "flag": "disposal"
+   "flag": ""
   },
   {
    "code": "4938",
@@ -4825,7 +4825,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -34.8159509202454,
-   "flag": "disposal"
+   "flag": ""
   },
   {
    "code": "6456",
@@ -5005,7 +5005,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -28.604651162790695,
-   "flag": "disposal"
+   "flag": ""
   },
   {
    "code": "6719",
@@ -5320,7 +5320,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -33.333333333333336,
-   "flag": "disposal"
+   "flag": ""
   },
   {
    "code": "8028",
@@ -5605,7 +5605,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -16.921768707482997,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "3131",
@@ -5710,7 +5710,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -10.204081632653061,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "3227",
@@ -5935,7 +5935,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -7.777777777777772,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "3455",
@@ -5965,7 +5965,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 25.0,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "3498",
@@ -6130,7 +6130,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -13.793103448275868,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "3693",
@@ -6520,7 +6520,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -9.952153110047856,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "5386",
@@ -6880,7 +6880,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 21.452145214521433,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "6207",
@@ -7495,7 +7495,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -20.347394540942933,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "7751",
