@@ -147,7 +147,7 @@
     {
      "code": "6515",
      "name": "穎崴",
-     "cap": 1448.7,
+     "cap": 1450.0,
      "signals": 2
     },
     {
@@ -695,7 +695,7 @@
     {
      "code": "6770",
      "name": "力積電",
-     "cap": 2591.6,
+     "cap": 2595.5,
      "signals": 1
     }
    ],
@@ -897,7 +897,7 @@
     {
      "code": "6515",
      "name": "穎崴",
-     "cap": 1448.7,
+     "cap": 1450.0,
      "signals": 2
     },
     {
@@ -3609,7 +3609,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -9.492273730684332,
-   "flag": "disposal"
+   "flag": ""
   },
   {
    "code": "3450",
@@ -4869,7 +4869,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -21.094640820980615,
-   "flag": "disposal"
+   "flag": ""
   },
   {
    "code": "6515",
@@ -5619,7 +5619,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 1.3207547169811429,
-   "flag": "notice"
+   "flag": ""
   },
   {
    "code": "3131",
@@ -5829,7 +5829,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -29.846153846153843,
-   "flag": "disposal"
+   "flag": ""
   },
   {
    "code": "3289",
@@ -6084,7 +6084,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -6.607929515418498,
-   "flag": "notice"
+   "flag": ""
   },
   {
    "code": "3675",
@@ -6159,7 +6159,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -5.096660808435849,
-   "flag": "disposal"
+   "flag": ""
   },
   {
    "code": "3707",
@@ -6534,7 +6534,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -0.8324661810613865,
-   "flag": "notice"
+   "flag": ""
   },
   {
    "code": "5386",
@@ -6789,7 +6789,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 25.373134328358194,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "6150",
@@ -6894,7 +6894,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 27.399650959860388,
-   "flag": "notice"
+   "flag": ""
   },
   {
    "code": "6207",
@@ -7479,7 +7479,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 78.72340425531914,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "7734",
@@ -7494,7 +7494,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -8.64864864864865,
-   "flag": "notice"
+   "flag": ""
   },
   {
    "code": "7751",
@@ -7524,7 +7524,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 22.222222222222232,
-   "flag": "notice"
+   "flag": ""
   },
   {
    "code": "7792",
