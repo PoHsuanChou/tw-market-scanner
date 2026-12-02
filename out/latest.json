@@ -664,7 +664,7 @@
     {
      "code": "3324",
      "name": "雙鴻",
-     "cap": 832.1,
+     "cap": 837.3,
      "signals": 0
     }
    ],
@@ -5500,7 +5500,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -20.71428571428572,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "3105",
@@ -5575,7 +5575,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -13.856068743286787,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "3211",
@@ -5755,7 +5755,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -31.23076923076923,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "3354",
@@ -6040,7 +6040,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -13.605442176870753,
-   "flag": "notice"
+   "flag": "disposal"
   },
   {
    "code": "3693",
@@ -6505,7 +6505,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 54.609929078014204,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "5475",
@@ -6625,7 +6625,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 54.54545454545454,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "6146",
@@ -7390,7 +7390,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 13.35616438356164,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "7792",
@@ -7645,7 +7645,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -2.564102564102566,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "8299",

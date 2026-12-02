@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-02T09:31:13+00:00",
+  "run_at": "2026-12-02T12:34:17+00:00",
   "sources": {
     "twse_day": {
       "ok": true,
@@ -67,7 +67,7 @@
     },
     "twse_t86": {
       "ok": true,
-      "rows": 1354
+      "rows": 1357
     }
   },
   "data_date": "2026-12-02",
@@ -88,5 +88,5 @@
     ],
     "tdcc_date": "2026-11-27"
   },
-  "adjust_new_events": 3
+  "adjust_new_events": 0
 }
