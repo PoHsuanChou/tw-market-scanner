@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-02T12:34:17+00:00",
+  "run_at": "2026-12-03T09:30:56+00:00",
   "sources": {
     "twse_day": {
       "ok": true,
-      "rows": 1396,
-      "date": "2026-12-02"
+      "rows": 1395,
+      "date": "2026-12-03"
     },
     "twse_margin": {
       "ok": true
@@ -18,16 +18,16 @@
     "tpex_day": {
       "ok": true,
       "rows": 1023,
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     "tpex_margin": {
       "ok": true,
-      "warning": "日期 ['2026-12-01'] 與主日期 2026-12-02 不一致，該來源欄位留空"
+      "warning": "日期 ['2026-12-02'] 與主日期 2026-12-03 不一致，該來源欄位留空"
     },
     "tpex_inst": {
       "ok": true,
-      "rows": 894,
-      "date": "2026-12-02"
+      "rows": 878,
+      "date": "2026-12-03"
     },
     "tpex_rev": {
       "ok": true
@@ -55,8 +55,8 @@
     },
     "twse_day_dated": {
       "ok": true,
-      "rows": 1396,
-      "date": "2026-12-02"
+      "rows": 1395,
+      "date": "2026-12-03"
     },
     "twse_margin_dated": {
       "ok": true,
@@ -67,10 +67,10 @@
     },
     "twse_t86": {
       "ok": true,
-      "rows": 1357
+      "rows": 1346
     }
   },
-  "data_date": "2026-12-02",
+  "data_date": "2026-12-03",
   "industry_code_conflicts": [
     {
       "industry_code": "17",
@@ -81,12 +81,12 @@
     }
   ],
   "history": {
-    "daily_rows": 2419,
+    "daily_rows": 2418,
     "margin_continuity": null,
     "revenue_months": [
       "2026-10"
     ],
     "tdcc_date": "2026-11-27"
   },
-  "adjust_new_events": 0
+  "adjust_new_events": 10
 }
