@@ -584,7 +584,7 @@
      "code": "3081",
      "name": "聯亞",
      "cap": 1701.2,
-     "signals": 2
+     "signals": 1
     },
     {
      "code": "2455",
@@ -6065,13 +6065,13 @@
    "industry": "通信網路業",
    "close": 1670.0,
    "A": false,
-   "B": true,
+   "B": false,
    "C": false,
    "D": true,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -4.571428571428571,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "3105",
@@ -6221,7 +6221,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 17.82608695652175,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "3236",
@@ -6326,7 +6326,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -12.796208530805686,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "3354",
@@ -6416,7 +6416,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 11.379310344827577,
-   "flag": "notice"
+   "flag": "disposal"
   },
   {
    "code": "3455",
@@ -6491,7 +6491,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 37.665782493368695,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "3570",
@@ -6686,7 +6686,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -3.8461538461538436,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "4749",
@@ -7076,7 +7076,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 56.09137055837563,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "5475",
@@ -7271,7 +7271,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 38.87096774193548,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "6163",
@@ -7811,7 +7811,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 24.95446265938068,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "6708",
