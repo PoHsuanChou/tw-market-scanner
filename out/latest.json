@@ -627,7 +627,7 @@
     {
      "code": "3017",
      "name": "奇鋐",
-     "cap": 10091.6,
+     "cap": 10138.1,
      "signals": 1
     },
     {
@@ -4138,7 +4138,7 @@
    "industry": "電腦及週邊設備業",
    "close": 81.2,
    "A": false,
-   "B": true,
+   "B": false,
    "C": false,
    "D": false,
    "c_basis": "tdcc",
@@ -4594,7 +4594,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -0.5649717514124242,
-   "flag": ""
+   "flag": "disposal"
   },
   {
    "code": "6214",
@@ -6259,7 +6259,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -18.37944664031621,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "4908",
@@ -6379,7 +6379,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -10.04304160688666,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "4991",
@@ -6409,7 +6409,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -18.905472636815922,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "5230",
@@ -6649,7 +6649,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 29.520295202952028,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "5498",
@@ -6814,7 +6814,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 8.045977011494276,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "6173",
@@ -6829,7 +6829,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -18.25,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "6182",
@@ -6949,7 +6949,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -5.999999999999995,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "6223",
@@ -7039,7 +7039,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 24.708624708624715,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "6265",
@@ -7234,7 +7234,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 58.93587994542975,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "6640",
@@ -7759,7 +7759,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 2.750000000000008,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "8272",
@@ -7774,7 +7774,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 31.034482758620683,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "8299",
