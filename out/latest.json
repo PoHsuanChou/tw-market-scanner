@@ -477,7 +477,7 @@
     {
      "code": "4979",
      "name": "華星光",
-     "cap": 449.8,
+     "cap": 450.3,
      "signals": 1
     }
    ],
@@ -5524,7 +5524,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 19.298245614035082,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "3131",
@@ -5869,7 +5869,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 23.754789272030653,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "3498",
@@ -5914,7 +5914,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 33.18284424379232,
-   "flag": "notice"
+   "flag": "disposal"
   },
   {
    "code": "3570",
@@ -6094,7 +6094,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -24.8,
-   "flag": "notice"
+   "flag": "disposal"
   },
   {
    "code": "4749",
@@ -6619,7 +6619,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 73.64016736401675,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "6146",
@@ -7024,7 +7024,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -15.79892280071813,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "6532",
@@ -7639,7 +7639,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -30.434782608695656,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "8227",
