@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-09T08:37:12+00:00",
- "date": "2026-12-09",
+ "updated_at": "2026-12-10T00:01:16+00:00",
+ "date": "2026-12-10",
  "accel_pp": 5,
  "chains": [
   {
@@ -332,20 +332,19 @@
    "name": "AI運算（GPU/ASIC）",
    "metric": "revenue",
    "agg": {
-    "bucket": "2026Q2",
-    "total_b": 137.3,
-    "yoy": 95.2,
-    "prev_yoy": 71.5,
-    "accel": 23.7,
-    "n": 3,
+    "bucket": "2026Q3",
+    "total_b": 129.2,
+    "yoy": 95.0,
+    "prev_yoy": 95.2,
+    "accel": -0.2,
+    "n": 2,
     "names": [
      "AMD",
-     "Broadcom",
      "NVIDIA"
     ]
    },
-   "direction": "順風",
-   "verdict": "加速中（+23.7pp）",
+   "direction": "平穩",
+   "verdict": "平穩（-0.2pp）",
    "tw_note": "CoWoS/先進封裝、IC載板（欣興、南電）、散熱（奇鋐、雙鴻、健策）、ODM 出貨動能確認",
    "tw_categories": [
     "ABF載板/CCL",
@@ -370,11 +369,6 @@
     "NVIDIA": {
      "ticker": "NVDA",
      "series": [
-      {
-       "end": "2024-04-28",
-       "val_b": 26.04,
-       "yoy": 262.1
-      },
       {
        "end": "2024-07-28",
        "val_b": 30.04,
@@ -419,6 +413,11 @@
        "end": "2026-07-26",
        "val_b": 96.22,
        "yoy": 105.9
+      },
+      {
+       "end": "2026-10-25",
+       "val_b": 115.84,
+       "yoy": 103.2
       }
      ]
     },
@@ -1165,8 +1164,8 @@
    "direction": "順風",
    "detail": "雲端資本支出鏈 2026Q3 Capex YoY +117.8%（+31.3pp，5 家）",
    "chain": "雲端資本支出",
-   "date": "2026-12-09",
-   "expires": "2027-03-19",
+   "date": "2026-12-10",
+   "expires": "2027-03-20",
    "small": false
   },
   {
@@ -1175,8 +1174,8 @@
    "direction": "順風",
    "detail": "雲端資本支出鏈 2026Q3 Capex YoY +117.8%（+31.3pp，5 家）",
    "chain": "雲端資本支出",
-   "date": "2026-12-09",
-   "expires": "2027-03-19",
+   "date": "2026-12-10",
+   "expires": "2027-03-20",
    "small": false
   },
   {
@@ -1185,8 +1184,8 @@
    "direction": "順風",
    "detail": "雲端資本支出鏈 2026Q3 Capex YoY +117.8%（+31.3pp，5 家）",
    "chain": "雲端資本支出",
-   "date": "2026-12-09",
-   "expires": "2027-03-19",
+   "date": "2026-12-10",
+   "expires": "2027-03-20",
    "small": false
   },
   {
@@ -1195,8 +1194,8 @@
    "direction": "順風",
    "detail": "雲端資本支出鏈 2026Q3 Capex YoY +117.8%（+31.3pp，5 家）",
    "chain": "雲端資本支出",
-   "date": "2026-12-09",
-   "expires": "2027-03-19",
+   "date": "2026-12-10",
+   "expires": "2027-03-20",
    "small": false
   },
   {
@@ -1205,8 +1204,8 @@
    "direction": "順風",
    "detail": "雲端資本支出鏈 2026Q3 Capex YoY +117.8%（+31.3pp，5 家）",
    "chain": "雲端資本支出",
-   "date": "2026-12-09",
-   "expires": "2027-03-19",
+   "date": "2026-12-10",
+   "expires": "2027-03-20",
    "small": false
   },
   {
@@ -1215,8 +1214,8 @@
    "direction": "順風",
    "detail": "雲端資本支出鏈 2026Q3 Capex YoY +117.8%（+31.3pp，5 家）",
    "chain": "雲端資本支出",
-   "date": "2026-12-09",
-   "expires": "2027-03-19",
+   "date": "2026-12-10",
+   "expires": "2027-03-20",
    "small": false
   },
   {
@@ -1225,38 +1224,8 @@
    "direction": "順風",
    "detail": "雲端資本支出鏈 2026Q3 Capex YoY +117.8%（+31.3pp，5 家）",
    "chain": "雲端資本支出",
-   "date": "2026-12-09",
-   "expires": "2027-03-19",
-   "small": false
-  },
-  {
-   "scope": "category",
-   "key": "ABF載板/CCL",
-   "direction": "順風",
-   "detail": "AI運算（GPU/ASIC）鏈 2026Q2 營收 YoY +95.2%（+23.7pp，3 家）",
-   "chain": "AI運算（GPU/ASIC）",
-   "date": "2026-12-09",
-   "expires": "2027-03-19",
-   "small": false
-  },
-  {
-   "scope": "category",
-   "key": "散熱模組/液冷",
-   "direction": "順風",
-   "detail": "AI運算（GPU/ASIC）鏈 2026Q2 營收 YoY +95.2%（+23.7pp，3 家）",
-   "chain": "AI運算（GPU/ASIC）",
-   "date": "2026-12-09",
-   "expires": "2027-03-19",
-   "small": false
-  },
-  {
-   "scope": "category",
-   "key": "高速銅纜/連接器",
-   "direction": "順風",
-   "detail": "AI運算（GPU/ASIC）鏈 2026Q2 營收 YoY +95.2%（+23.7pp，3 家）",
-   "chain": "AI運算（GPU/ASIC）",
-   "date": "2026-12-09",
-   "expires": "2027-03-19",
+   "date": "2026-12-10",
+   "expires": "2027-03-20",
    "small": false
   },
   {
@@ -1265,8 +1234,8 @@
    "direction": "順風",
    "detail": "光通訊/CPO鏈 2026Q3 營收 YoY +65.1%（+15.5pp，3 家）",
    "chain": "光通訊/CPO",
-   "date": "2026-12-09",
-   "expires": "2027-03-19",
+   "date": "2026-12-10",
+   "expires": "2027-03-20",
    "small": false
   },
   {
@@ -1275,8 +1244,8 @@
    "direction": "順風",
    "detail": "光通訊/CPO鏈 2026Q3 營收 YoY +65.1%（+15.5pp，3 家）",
    "chain": "光通訊/CPO",
-   "date": "2026-12-09",
-   "expires": "2027-03-19",
+   "date": "2026-12-10",
+   "expires": "2027-03-20",
    "small": false
   },
   {
@@ -1285,8 +1254,8 @@
    "direction": "順風",
    "detail": "電源/熱管理基礎設施鏈 2026Q3 營收 YoY +37.9%（+13.0pp，3 家）",
    "chain": "電源/熱管理基礎設施",
-   "date": "2026-12-09",
-   "expires": "2027-03-19",
+   "date": "2026-12-10",
+   "expires": "2027-03-20",
    "small": false
   },
   {
@@ -1295,8 +1264,8 @@
    "direction": "順風",
    "detail": "電源/熱管理基礎設施鏈 2026Q3 營收 YoY +37.9%（+13.0pp，3 家）",
    "chain": "電源/熱管理基礎設施",
-   "date": "2026-12-09",
-   "expires": "2027-03-19",
+   "date": "2026-12-10",
+   "expires": "2027-03-20",
    "small": false
   },
   {
@@ -1305,8 +1274,8 @@
    "direction": "順風",
    "detail": "電源/熱管理基礎設施鏈 2026Q3 營收 YoY +37.9%（+13.0pp，3 家）",
    "chain": "電源/熱管理基礎設施",
-   "date": "2026-12-09",
-   "expires": "2027-03-19",
+   "date": "2026-12-10",
+   "expires": "2027-03-20",
    "small": false
   },
   {
@@ -1315,8 +1284,8 @@
    "direction": "順風",
    "detail": "網通/交換器鏈 2026Q3 營收 YoY +72.4%（+20.7pp，2 家）",
    "chain": "網通/交換器",
-   "date": "2026-12-09",
-   "expires": "2027-03-19",
+   "date": "2026-12-10",
+   "expires": "2027-03-20",
    "small": false
   },
   {
@@ -1325,8 +1294,8 @@
    "direction": "順風",
    "detail": "網通/交換器鏈 2026Q3 營收 YoY +72.4%（+20.7pp，2 家）",
    "chain": "網通/交換器",
-   "date": "2026-12-09",
-   "expires": "2027-03-19",
+   "date": "2026-12-10",
+   "expires": "2027-03-20",
    "small": false
   },
   {
@@ -1335,8 +1304,8 @@
    "direction": "順風",
    "detail": "記憶體鏈 2026Q3 營收 YoY +379.3%（+33.6pp，1 家）",
    "chain": "記憶體",
-   "date": "2026-12-09",
-   "expires": "2027-03-19",
+   "date": "2026-12-10",
+   "expires": "2027-03-20",
    "small": true
   }
  ],
@@ -1346,16 +1315,8 @@
     "direction": "順風",
     "detail": "雲端資本支出鏈 2026Q3 Capex YoY +117.8%（+31.3pp，5 家）",
     "chain": "雲端資本支出",
-    "date": "2026-12-09",
-    "expires": "2027-03-19",
-    "small": false
-   },
-   {
-    "direction": "順風",
-    "detail": "AI運算（GPU/ASIC）鏈 2026Q2 營收 YoY +95.2%（+23.7pp，3 家）",
-    "chain": "AI運算（GPU/ASIC）",
-    "date": "2026-12-09",
-    "expires": "2027-03-19",
+    "date": "2026-12-10",
+    "expires": "2027-03-20",
     "small": false
    }
   ],
@@ -1364,8 +1325,8 @@
     "direction": "順風",
     "detail": "雲端資本支出鏈 2026Q3 Capex YoY +117.8%（+31.3pp，5 家）",
     "chain": "雲端資本支出",
-    "date": "2026-12-09",
-    "expires": "2027-03-19",
+    "date": "2026-12-10",
+    "expires": "2027-03-20",
     "small": false
    }
   ],
@@ -1374,24 +1335,16 @@
     "direction": "順風",
     "detail": "雲端資本支出鏈 2026Q3 Capex YoY +117.8%（+31.3pp，5 家）",
     "chain": "雲端資本支出",
-    "date": "2026-12-09",
-    "expires": "2027-03-19",
-    "small": false
-   },
-   {
-    "direction": "順風",
-    "detail": "AI運算（GPU/ASIC）鏈 2026Q2 營收 YoY +95.2%（+23.7pp，3 家）",
-    "chain": "AI運算（GPU/ASIC）",
-    "date": "2026-12-09",
-    "expires": "2027-03-19",
+    "date": "2026-12-10",
+    "expires": "2027-03-20",
     "small": false
    },
    {
     "direction": "順風",
     "detail": "網通/交換器鏈 2026Q3 營收 YoY +72.4%（+20.7pp，2 家）",
     "chain": "網通/交換器",
-    "date": "2026-12-09",
-    "expires": "2027-03-19",
+    "date": "2026-12-10",
+    "expires": "2027-03-20",
     "small": false
    }
   ],
@@ -1400,24 +1353,16 @@
     "direction": "順風",
     "detail": "雲端資本支出鏈 2026Q3 Capex YoY +117.8%（+31.3pp，5 家）",
     "chain": "雲端資本支出",
-    "date": "2026-12-09",
-    "expires": "2027-03-19",
-    "small": false
-   },
-   {
-    "direction": "順風",
-    "detail": "AI運算（GPU/ASIC）鏈 2026Q2 營收 YoY +95.2%（+23.7pp，3 家）",
-    "chain": "AI運算（GPU/ASIC）",
-    "date": "2026-12-09",
-    "expires": "2027-03-19",
+    "date": "2026-12-10",
+    "expires": "2027-03-20",
     "small": false
    },
    {
     "direction": "順風",
     "detail": "電源/熱管理基礎設施鏈 2026Q3 營收 YoY +37.9%（+13.0pp，3 家）",
     "chain": "電源/熱管理基礎設施",
-    "date": "2026-12-09",
-    "expires": "2027-03-19",
+    "date": "2026-12-10",
+    "expires": "2027-03-20",
     "small": false
    }
   ],
@@ -1426,16 +1371,16 @@
     "direction": "順風",
     "detail": "雲端資本支出鏈 2026Q3 Capex YoY +117.8%（+31.3pp，5 家）",
     "chain": "雲端資本支出",
-    "date": "2026-12-09",
-    "expires": "2027-03-19",
+    "date": "2026-12-10",
+    "expires": "2027-03-20",
     "small": false
    },
    {
     "direction": "順風",
     "detail": "電源/熱管理基礎設施鏈 2026Q3 營收 YoY +37.9%（+13.0pp，3 家）",
     "chain": "電源/熱管理基礎設施",
-    "date": "2026-12-09",
-    "expires": "2027-03-19",
+    "date": "2026-12-10",
+    "expires": "2027-03-20",
     "small": false
    }
   ],
@@ -1444,16 +1389,16 @@
     "direction": "順風",
     "detail": "雲端資本支出鏈 2026Q3 Capex YoY +117.8%（+31.3pp，5 家）",
     "chain": "雲端資本支出",
-    "date": "2026-12-09",
-    "expires": "2027-03-19",
+    "date": "2026-12-10",
+    "expires": "2027-03-20",
     "small": false
    },
    {
     "direction": "順風",
     "detail": "電源/熱管理基礎設施鏈 2026Q3 營收 YoY +37.9%（+13.0pp，3 家）",
     "chain": "電源/熱管理基礎設施",
-    "date": "2026-12-09",
-    "expires": "2027-03-19",
+    "date": "2026-12-10",
+    "expires": "2027-03-20",
     "small": false
    }
   ],
@@ -1462,16 +1407,8 @@
     "direction": "順風",
     "detail": "雲端資本支出鏈 2026Q3 Capex YoY +117.8%（+31.3pp，5 家）",
     "chain": "雲端資本支出",
-    "date": "2026-12-09",
-    "expires": "2027-03-19",
-    "small": false
-   },
-   {
-    "direction": "順風",
-    "detail": "AI運算（GPU/ASIC）鏈 2026Q2 營收 YoY +95.2%（+23.7pp，3 家）",
-    "chain": "AI運算（GPU/ASIC）",
-    "date": "2026-12-09",
-    "expires": "2027-03-19",
+    "date": "2026-12-10",
+    "expires": "2027-03-20",
     "small": false
    }
   ],
@@ -1480,24 +1417,16 @@
     "direction": "順風",
     "detail": "雲端資本支出鏈 2026Q3 Capex YoY +117.8%（+31.3pp，5 家）",
     "chain": "雲端資本支出",
-    "date": "2026-12-09",
-    "expires": "2027-03-19",
-    "small": false
-   },
-   {
-    "direction": "順風",
-    "detail": "AI運算（GPU/ASIC）鏈 2026Q2 營收 YoY +95.2%（+23.7pp，3 家）",
-    "chain": "AI運算（GPU/ASIC）",
-    "date": "2026-12-09",
-    "expires": "2027-03-19",
+    "date": "2026-12-10",
+    "expires": "2027-03-20",
     "small": false
    },
    {
     "direction": "順風",
     "detail": "網通/交換器鏈 2026Q3 營收 YoY +72.4%（+20.7pp，2 家）",
     "chain": "網通/交換器",
-    "date": "2026-12-09",
-    "expires": "2027-03-19",
+    "date": "2026-12-10",
+    "expires": "2027-03-20",
     "small": false
    }
   ],
@@ -1506,16 +1435,16 @@
     "direction": "順風",
     "detail": "雲端資本支出鏈 2026Q3 Capex YoY +117.8%（+31.3pp，5 家）",
     "chain": "雲端資本支出",
-    "date": "2026-12-09",
-    "expires": "2027-03-19",
+    "date": "2026-12-10",
+    "expires": "2027-03-20",
     "small": false
    },
    {
     "direction": "順風",
     "detail": "光通訊/CPO鏈 2026Q3 營收 YoY +65.1%（+15.5pp，3 家）",
     "chain": "光通訊/CPO",
-    "date": "2026-12-09",
-    "expires": "2027-03-19",
+    "date": "2026-12-10",
+    "expires": "2027-03-20",
     "small": false
    }
   ],
@@ -1524,16 +1453,16 @@
     "direction": "順風",
     "detail": "雲端資本支出鏈 2026Q3 Capex YoY +117.8%（+31.3pp，5 家）",
     "chain": "雲端資本支出",
-    "date": "2026-12-09",
-    "expires": "2027-03-19",
+    "date": "2026-12-10",
+    "expires": "2027-03-20",
     "small": false
    },
    {
     "direction": "順風",
     "detail": "光通訊/CPO鏈 2026Q3 營收 YoY +65.1%（+15.5pp，3 家）",
     "chain": "光通訊/CPO",
-    "date": "2026-12-09",
-    "expires": "2027-03-19",
+    "date": "2026-12-10",
+    "expires": "2027-03-20",
     "small": false
    }
   ],
@@ -1542,16 +1471,16 @@
     "direction": "順風",
     "detail": "雲端資本支出鏈 2026Q3 Capex YoY +117.8%（+31.3pp，5 家）",
     "chain": "雲端資本支出",
-    "date": "2026-12-09",
-    "expires": "2027-03-19",
+    "date": "2026-12-10",
+    "expires": "2027-03-20",
     "small": false
    },
    {
     "direction": "順風",
     "detail": "光通訊/CPO鏈 2026Q3 營收 YoY +65.1%（+15.5pp，3 家）",
     "chain": "光通訊/CPO",
-    "date": "2026-12-09",
-    "expires": "2027-03-19",
+    "date": "2026-12-10",
+    "expires": "2027-03-20",
     "small": false
    }
   ],
@@ -1560,16 +1489,16 @@
     "direction": "順風",
     "detail": "雲端資本支出鏈 2026Q3 Capex YoY +117.8%（+31.3pp，5 家）",
     "chain": "雲端資本支出",
-    "date": "2026-12-09",
-    "expires": "2027-03-19",
+    "date": "2026-12-10",
+    "expires": "2027-03-20",
     "small": false
    },
    {
     "direction": "順風",
     "detail": "電源/熱管理基礎設施鏈 2026Q3 營收 YoY +37.9%（+13.0pp，3 家）",
     "chain": "電源/熱管理基礎設施",
-    "date": "2026-12-09",
-    "expires": "2027-03-19",
+    "date": "2026-12-10",
+    "expires": "2027-03-20",
     "small": false
    }
   ],
@@ -1578,24 +1507,16 @@
     "direction": "順風",
     "detail": "雲端資本支出鏈 2026Q3 Capex YoY +117.8%（+31.3pp，5 家）",
     "chain": "雲端資本支出",
-    "date": "2026-12-09",
-    "expires": "2027-03-19",
-    "small": false
-   },
-   {
-    "direction": "順風",
-    "detail": "AI運算（GPU/ASIC）鏈 2026Q2 營收 YoY +95.2%（+23.7pp，3 家）",
-    "chain": "AI運算（GPU/ASIC）",
-    "date": "2026-12-09",
-    "expires": "2027-03-19",
+    "date": "2026-12-10",
+    "expires": "2027-03-20",
     "small": false
    },
    {
     "direction": "順風",
     "detail": "網通/交換器鏈 2026Q3 營收 YoY +72.4%（+20.7pp，2 家）",
     "chain": "網通/交換器",
-    "date": "2026-12-09",
-    "expires": "2027-03-19",
+    "date": "2026-12-10",
+    "expires": "2027-03-20",
     "small": false
    }
   ],
@@ -1604,58 +1525,8 @@
     "direction": "順風",
     "detail": "雲端資本支出鏈 2026Q3 Capex YoY +117.8%（+31.3pp，5 家）",
     "chain": "雲端資本支出",
-    "date": "2026-12-09",
-    "expires": "2027-03-19",
-    "small": false
-   }
-  ],
-  "晶圓代工": [
-   {
-    "direction": "順風",
-    "detail": "AI運算（GPU/ASIC）鏈 2026Q2 營收 YoY +95.2%（+23.7pp，3 家）",
-    "chain": "AI運算（GPU/ASIC）",
-    "date": "2026-12-09",
-    "expires": "2027-03-19",
-    "small": false
-   }
-  ],
-  "IC設計-AI/ASIC": [
-   {
-    "direction": "順風",
-    "detail": "AI運算（GPU/ASIC）鏈 2026Q2 營收 YoY +95.2%（+23.7pp，3 家）",
-    "chain": "AI運算（GPU/ASIC）",
-    "date": "2026-12-09",
-    "expires": "2027-03-19",
-    "small": false
-   }
-  ],
-  "CoWoS/先進封裝設備": [
-   {
-    "direction": "順風",
-    "detail": "AI運算（GPU/ASIC）鏈 2026Q2 營收 YoY +95.2%（+23.7pp，3 家）",
-    "chain": "AI運算（GPU/ASIC）",
-    "date": "2026-12-09",
-    "expires": "2027-03-19",
-    "small": false
-   }
-  ],
-  "封測": [
-   {
-    "direction": "順風",
-    "detail": "AI運算（GPU/ASIC）鏈 2026Q2 營收 YoY +95.2%（+23.7pp，3 家）",
-    "chain": "AI運算（GPU/ASIC）",
-    "date": "2026-12-09",
-    "expires": "2027-03-19",
-    "small": false
-   }
-  ],
-  "測試介面(探針卡/測試座)": [
-   {
-    "direction": "順風",
-    "detail": "AI運算（GPU/ASIC）鏈 2026Q2 營收 YoY +95.2%（+23.7pp，3 家）",
-    "chain": "AI運算（GPU/ASIC）",
-    "date": "2026-12-09",
-    "expires": "2027-03-19",
+    "date": "2026-12-10",
+    "expires": "2027-03-20",
     "small": false
    }
   ],
@@ -1664,8 +1535,8 @@
     "direction": "順風",
     "detail": "光通訊/CPO鏈 2026Q3 營收 YoY +65.1%（+15.5pp，3 家）",
     "chain": "光通訊/CPO",
-    "date": "2026-12-09",
-    "expires": "2027-03-19",
+    "date": "2026-12-10",
+    "expires": "2027-03-20",
     "small": false
    }
   ],
@@ -1674,8 +1545,8 @@
     "direction": "順風",
     "detail": "網通/交換器鏈 2026Q3 營收 YoY +72.4%（+20.7pp，2 家）",
     "chain": "網通/交換器",
-    "date": "2026-12-09",
-    "expires": "2027-03-19",
+    "date": "2026-12-10",
+    "expires": "2027-03-20",
     "small": false
    }
   ],
@@ -1684,8 +1555,8 @@
     "direction": "順風",
     "detail": "記憶體鏈 2026Q3 營收 YoY +379.3%（+33.6pp，1 家）",
     "chain": "記憶體",
-    "date": "2026-12-09",
-    "expires": "2027-03-19",
+    "date": "2026-12-10",
+    "expires": "2027-03-20",
     "small": true
    }
   ],
@@ -1694,8 +1565,8 @@
     "direction": "順風",
     "detail": "記憶體鏈 2026Q3 營收 YoY +379.3%（+33.6pp，1 家）",
     "chain": "記憶體",
-    "date": "2026-12-09",
-    "expires": "2027-03-19",
+    "date": "2026-12-10",
+    "expires": "2027-03-20",
     "small": true
    }
   ],
@@ -1704,11 +1575,17 @@
     "direction": "順風",
     "detail": "記憶體鏈 2026Q3 營收 YoY +379.3%（+33.6pp，1 家）",
     "chain": "記憶體",
-    "date": "2026-12-09",
-    "expires": "2027-03-19",
+    "date": "2026-12-10",
+    "expires": "2027-03-20",
     "small": true
    }
   ]
  },
- "new_updates": []
+ "new_updates": [
+  {
+   "company": "NVIDIA",
+   "end": "2026-10-25",
+   "chain": "AI運算（GPU/ASIC）"
+  }
+ ]
 }
