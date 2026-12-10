@@ -262,3 +262,11 @@
 {"data_date":"2026-12-09","rules_version":"2026-11-13.1","industry":"電子通路業","n_stocks":14,"A":false,"B":false,"C":false,"D":false,"score":0,"known":4,"delta_4w":0}
 {"data_date":"2026-12-09","rules_version":"2026-11-13.1","industry":"電子零組件業","n_stocks":88,"A":false,"B":false,"C":false,"D":false,"score":0,"known":4,"delta_4w":0}
 {"data_date":"2026-12-09","rules_version":"2026-11-13.1","industry":"電腦及週邊設備業","n_stocks":44,"A":false,"B":false,"C":false,"D":false,"score":0,"known":4,"delta_4w":0}
+{"data_date":"2026-12-10","rules_version":"2026-11-13.1","industry":"資訊服務業","n_stocks":23,"A":true,"B":false,"C":false,"D":false,"score":1,"known":4,"delta_4w":0}
+{"data_date":"2026-12-10","rules_version":"2026-11-13.1","industry":"通信網路業","n_stocks":33,"A":true,"B":false,"C":false,"D":false,"score":1,"known":4,"delta_4w":1}
+{"data_date":"2026-12-10","rules_version":"2026-11-13.1","industry":"光電業","n_stocks":44,"A":false,"B":false,"C":false,"D":false,"score":0,"known":4,"delta_4w":-1}
+{"data_date":"2026-12-10","rules_version":"2026-11-13.1","industry":"其他電子業","n_stocks":36,"A":false,"B":false,"C":false,"D":false,"score":0,"known":4,"delta_4w":0}
+{"data_date":"2026-12-10","rules_version":"2026-11-13.1","industry":"半導體業","n_stocks":113,"A":false,"B":false,"C":false,"D":false,"score":0,"known":4,"delta_4w":0}
+{"data_date":"2026-12-10","rules_version":"2026-11-13.1","industry":"電子通路業","n_stocks":13,"A":false,"B":false,"C":false,"D":false,"score":0,"known":4,"delta_4w":0}
+{"data_date":"2026-12-10","rules_version":"2026-11-13.1","industry":"電子零組件業","n_stocks":87,"A":false,"B":false,"C":false,"D":false,"score":0,"known":4,"delta_4w":0}
+{"data_date":"2026-12-10","rules_version":"2026-11-13.1","industry":"電腦及週邊設備業","n_stocks":43,"A":false,"B":false,"C":false,"D":false,"score":0,"known":4,"delta_4w":0}
