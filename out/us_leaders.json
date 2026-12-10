@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T00:01:16+00:00",
+ "updated_at": "2026-12-10T12:05:08+00:00",
  "date": "2026-12-10",
  "accel_pp": 5,
  "chains": [
@@ -1581,11 +1581,5 @@
    }
   ]
  },
- "new_updates": [
-  {
-   "company": "NVIDIA",
-   "end": "2026-10-25",
-   "chain": "AI運算（GPU/ASIC）"
-  }
- ]
+ "new_updates": []
 }
