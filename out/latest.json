@@ -421,7 +421,7 @@
     {
      "code": "6669",
      "name": "緯穎",
-     "cap": 8319.0,
+     "cap": 8672.8,
      "signals": 1
     }
    ],
@@ -3948,7 +3948,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -25.461847389558233,
-   "flag": "disposal"
+   "flag": ""
   },
   {
    "code": "3661",
@@ -6063,7 +6063,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -21.350210970464133,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "3675",
@@ -6633,7 +6633,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 41.11310592459603,
-   "flag": "notice"
+   "flag": "disposal"
   },
   {
    "code": "5498",
@@ -7008,7 +7008,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 29.943502824858758,
-   "flag": "notice"
+   "flag": "disposal"
   },
   {
    "code": "6265",
@@ -7038,7 +7038,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -38.58490566037736,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "6290",
@@ -7188,7 +7188,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 76.50753768844223,
-   "flag": "notice"
+   "flag": "disposal"
   },
   {
    "code": "6640",
@@ -7308,7 +7308,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -42.88864388092614,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "6725",
