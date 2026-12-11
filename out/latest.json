@@ -495,7 +495,7 @@
     {
      "code": "3131",
      "name": "弘塑",
-     "cap": 437.0,
+     "cap": 445.6,
      "signals": 0
     }
    ],
@@ -1897,7 +1897,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 15.306122448979597,
-   "flag": "disposal"
+   "flag": ""
   },
   {
    "code": "2316",
@@ -5512,7 +5512,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 9.284332688588016,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "3131",
@@ -5572,7 +5572,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -13.360739979445013,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "3211",
@@ -6142,7 +6142,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -9.895833333333337,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "4908",
@@ -6622,7 +6622,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 38.47487001733103,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "6146",
@@ -6667,7 +6667,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -7.37240075614366,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "6150",
@@ -7342,7 +7342,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 27.0718232044199,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "7792",
@@ -7582,7 +7582,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -31.960784313725487,
-   "flag": "notice"
+   "flag": "disposal"
   },
   {
    "code": "8227",
@@ -7612,7 +7612,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 32.53012048192772,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "8272",
@@ -7627,7 +7627,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 25.628140703517598,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "8299",
