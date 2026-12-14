@@ -1,5 +1,11 @@
 {
- "checked_at": "2026-12-12T03:46:36+00:00",
- "ok": true,
- "problems": []
+ "checked_at": "2026-12-14T10:46:18+00:00",
+ "ok": false,
+ "problems": [
+  {
+   "level": "warn",
+   "code": "source_tpex_margin_warn",
+   "msg": "上櫃融資融券：日期 ['2026-12-11'] 與主日期 2026-12-14 不一致，該來源欄位留空"
+  }
+ ]
 }
