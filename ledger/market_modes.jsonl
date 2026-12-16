@@ -35,3 +35,4 @@
 {"tw_data_date":"2026-12-11","mode":"panic","inputs":{"vix":26.23,"sox5":-12.07,"sox20":-16.75,"nas5":-5.81,"nas20":-8.37},"us_asof":"2026-12-10","stale":false,"rules_version":"2026-11-13.1","recorded_at":"2026-12-11T09:31:59+00:00"}
 {"tw_data_date":"2026-12-14","mode":"neutral","inputs":{"vix":23.25,"sox5":-2.08,"sox20":-12.74,"nas5":-2.48,"nas20":-7.01},"us_asof":"2026-12-11","stale":false,"rules_version":"2026-11-13.1","recorded_at":"2026-12-14T09:36:25+00:00"}
 {"tw_data_date":"2026-12-15","mode":"neutral","inputs":{"vix":24.61,"sox5":-1.18,"sox20":-12.42,"nas5":-2.17,"nas20":-7.27},"us_asof":"2026-12-14","stale":false,"rules_version":"2026-11-13.1","recorded_at":"2026-12-15T09:35:00+00:00"}
+{"tw_data_date":"2026-12-16","mode":"neutral","inputs":{"vix":24.61,"sox5":-1.18,"sox20":-12.42,"nas5":-2.17,"nas20":-7.27},"us_asof":"2026-12-14","stale":false,"rules_version":"2026-11-13.1","recorded_at":"2026-12-16T09:37:45+00:00"}
