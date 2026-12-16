@@ -472,7 +472,7 @@
      "code": "6187",
      "name": "萬潤",
      "cap": 676.0,
-     "signals": 2
+     "signals": 1
     },
     {
      "code": "2467",
@@ -5442,7 +5442,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -15.476190476190476,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "3105",
@@ -5502,7 +5502,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 15.901060070671381,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "3163",
@@ -5832,7 +5832,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 23.752495009980045,
-   "flag": "notice"
+   "flag": "disposal"
   },
   {
    "code": "3624",
@@ -6477,7 +6477,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 20.431893687707635,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "6146",
@@ -6522,7 +6522,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -10.789980732177263,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "6150",
@@ -6552,7 +6552,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 4.45609436435126,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "6173",
@@ -6591,7 +6591,7 @@
    "industry": "半導體業",
    "close": 688.0,
    "A": false,
-   "B": true,
+   "B": false,
    "C": false,
    "D": true,
    "c_basis": "tdcc",
@@ -7092,7 +7092,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 48.57142857142858,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "6788",
@@ -7212,7 +7212,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 71.24060150375936,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "7828",
@@ -7467,7 +7467,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 42.04545454545454,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "8299",
