@@ -338,6 +338,37 @@
    "swing_strong": false
   },
   {
+   "theme": "散熱模組/液冷",
+   "n": 3,
+   "need": 2,
+   "strong_members": 1,
+   "strong": false,
+   "top": [
+    {
+     "code": "3017",
+     "name": "奇鋐",
+     "cap": 10177.5,
+     "signals": 1
+    },
+    {
+     "code": "3653",
+     "name": "健策",
+     "cap": 8103.6,
+     "signals": 3
+    },
+    {
+     "code": "3324",
+     "name": "雙鴻",
+     "cap": 808.3,
+     "signals": 2
+    }
+   ],
+   "rel20": 2.89,
+   "swing_members": 1,
+   "swing_need": 2,
+   "swing_strong": false
+  },
+  {
    "theme": "機殼/滑軌",
    "n": 3,
    "need": 2,
@@ -639,37 +670,6 @@
    ],
    "rel20": -4.34,
    "swing_members": 0,
-   "swing_need": 2,
-   "swing_strong": false
-  },
-  {
-   "theme": "散熱模組/液冷",
-   "n": 3,
-   "need": 2,
-   "strong_members": 0,
-   "strong": false,
-   "top": [
-    {
-     "code": "3017",
-     "name": "奇鋐",
-     "cap": 10177.5,
-     "signals": 1
-    },
-    {
-     "code": "3653",
-     "name": "健策",
-     "cap": 8103.6,
-     "signals": 2
-    },
-    {
-     "code": "3324",
-     "name": "雙鴻",
-     "cap": 808.3,
-     "signals": 2
-    }
-   ],
-   "rel20": 2.89,
-   "swing_members": 1,
    "swing_need": 2,
    "swing_strong": false
   },
@@ -3711,7 +3711,7 @@
    "industry": "電子零組件業",
    "close": 5505.0,
    "A": true,
-   "B": false,
+   "B": true,
    "C": false,
    "D": true,
    "c_basis": "tdcc",
@@ -5622,7 +5622,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -2.154195011337867,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "3357",
@@ -5682,7 +5682,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -21.408450704225356,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "3441",
@@ -5697,7 +5697,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 7.407407407407418,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "3455",
@@ -7062,7 +7062,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 52.04678362573099,
-   "flag": "notice"
+   "flag": "disposal"
   },
   {
    "code": "7734",
