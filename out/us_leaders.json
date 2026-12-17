@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T00:01:07+00:00",
+ "updated_at": "2026-12-17T03:56:04+00:00",
  "date": "2026-12-17",
  "accel_pp": 5,
  "chains": [
@@ -1582,11 +1582,5 @@
    }
   ]
  },
- "new_updates": [
-  {
-   "company": "Broadcom",
-   "end": "2026-11-01",
-   "chain": "AI運算（GPU/ASIC）"
-  }
- ]
+ "new_updates": []
 }
