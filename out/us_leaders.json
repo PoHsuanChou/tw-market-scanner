@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T00:01:34+00:00",
+ "updated_at": "2026-12-19T03:08:19+00:00",
  "date": "2026-12-19",
  "accel_pp": 5,
  "chains": [
@@ -1582,11 +1582,5 @@
    }
   ]
  },
- "new_updates": [
-  {
-   "company": "Micron",
-   "end": "2026-12-03",
-   "chain": "記憶體"
-  }
- ]
+ "new_updates": []
 }
