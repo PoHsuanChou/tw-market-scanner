@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-21T19:18:02+00:00",
+  "run_at": "2026-12-21T22:10:58+00:00",
   "sources": {
     "twse_day": {
       "ok": true,
@@ -54,14 +54,6 @@
     "tpex_disposal": {
       "ok": true
     },
-    "twse_day_dated": {
-      "ok": true,
-      "rows": 1405,
-      "date": "2026-12-21"
-    },
-    "twse_margin_dated": {
-      "ok": true
-    },
     "twse_mi_index": {
       "ok": true
     },
@@ -83,8 +75,8 @@
   "history": {
     "daily_rows": 2429,
     "margin_continuity": {
-      "compared": 1995,
-      "match_ratio": 0.9559,
+      "compared": 1941,
+      "match_ratio": 0.9547,
       "prev_file": "2026-12-18.csv.gz"
     },
     "revenue_months": [
