@@ -5765,7 +5765,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 16.967509025270754,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "3498",
@@ -5795,7 +5795,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 98.76543209876543,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "3564",
@@ -6395,7 +6395,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 120.00000000000001,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "5498",
@@ -6530,7 +6530,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 32.16463414634148,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "6173",
