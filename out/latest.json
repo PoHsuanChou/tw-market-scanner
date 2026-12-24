@@ -558,7 +558,7 @@
     {
      "code": "3163",
      "name": "波若威",
-     "cap": 319.4,
+     "cap": 319.9,
      "signals": 1
     },
     {
@@ -5434,7 +5434,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -16.828478964401295,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "3088",
@@ -6244,7 +6244,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 2.8784648187633266,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "5289",
@@ -7129,7 +7129,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 61.52897657213319,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "6829",
@@ -7504,7 +7504,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 85.26785714285717,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "8272",
