@@ -371,7 +371,7 @@
     {
      "code": "3665",
      "name": "貿聯-KY",
-     "cap": 2295.2,
+     "cap": 2296.8,
      "signals": 0
     },
     {
@@ -5464,7 +5464,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 20.809898762654665,
-   "flag": "notice"
+   "flag": ""
   },
   {
    "code": "3131",
@@ -5509,7 +5509,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -8.536585365853655,
-   "flag": "notice"
+   "flag": ""
   },
   {
    "code": "3211",
@@ -5794,7 +5794,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 12.318840579710155,
-   "flag": "notice"
+   "flag": ""
   },
   {
    "code": "3498",
@@ -6184,7 +6184,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -3.584229390681004,
-   "flag": "notice"
+   "flag": ""
   },
   {
    "code": "4991",
@@ -6454,7 +6454,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 96.86274509803923,
-   "flag": "notice"
+   "flag": ""
   },
   {
    "code": "5498",
@@ -6589,7 +6589,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 20.089285714285722,
-   "flag": "notice"
+   "flag": ""
   },
   {
    "code": "6173",
@@ -6739,7 +6739,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -28.189550425273392,
-   "flag": "notice"
+   "flag": ""
   },
   {
    "code": "6231",
@@ -6754,7 +6754,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 78.97213690438582,
-   "flag": "notice"
+   "flag": ""
   },
   {
    "code": "6234",
@@ -6784,7 +6784,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 96.82959048877147,
-   "flag": "notice"
+   "flag": ""
   },
   {
    "code": "6263",
@@ -6799,7 +6799,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 46.31578947368422,
-   "flag": "notice"
+   "flag": ""
   },
   {
    "code": "6274",
@@ -6889,7 +6889,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -30.927835051546392,
-   "flag": "notice"
+   "flag": ""
   },
   {
    "code": "6538",
