@@ -111,7 +111,7 @@
      "code": "2317",
      "name": "鴻海",
      "cap": 31670.4,
-     "signals": 3
+     "signals": 4
     },
     {
      "code": "2382",
@@ -194,37 +194,6 @@
    "swing_strong": true
   },
   {
-   "theme": "記憶體-控制器/模組",
-   "n": 3,
-   "need": 2,
-   "strong_members": 2,
-   "strong": true,
-   "top": [
-    {
-     "code": "8299",
-     "name": "群聯",
-     "cap": 3565.2,
-     "signals": 3
-    },
-    {
-     "code": "3260",
-     "name": "威剛",
-     "cap": 1204.8,
-     "signals": 3
-    },
-    {
-     "code": "4967",
-     "name": "十銓",
-     "cap": 207.5,
-     "signals": 1
-    }
-   ],
-   "rel20": 3.77,
-   "swing_members": 1,
-   "swing_need": 2,
-   "swing_strong": false
-  },
-  {
    "theme": "MCU",
    "n": 1,
    "need": 1,
@@ -235,44 +204,13 @@
      "code": "4919",
      "name": "新唐",
      "cap": 549.7,
-     "signals": 4
+     "signals": 3
     }
    ],
    "rel20": 35.39,
    "swing_members": 1,
    "swing_need": 1,
    "swing_strong": true
-  },
-  {
-   "theme": "IC設計-AI/ASIC",
-   "n": 3,
-   "need": 2,
-   "strong_members": 1,
-   "strong": false,
-   "top": [
-    {
-     "code": "2454",
-     "name": "聯發科",
-     "cap": 56413.1,
-     "signals": 1
-    },
-    {
-     "code": "3443",
-     "name": "創意",
-     "cap": 8637.1,
-     "signals": 1
-    },
-    {
-     "code": "3661",
-     "name": "世芯-KY",
-     "cap": 3564.4,
-     "signals": 3
-    }
-   ],
-   "rel20": 11.28,
-   "swing_members": 1,
-   "swing_need": 2,
-   "swing_strong": false
   },
   {
    "theme": "伺服器電源/PSU",
@@ -300,37 +238,6 @@
    "swing_strong": false
   },
   {
-   "theme": "散熱模組/液冷",
-   "n": 3,
-   "need": 2,
-   "strong_members": 1,
-   "strong": false,
-   "top": [
-    {
-     "code": "3017",
-     "name": "奇鋐",
-     "cap": 9171.6,
-     "signals": 1
-    },
-    {
-     "code": "3653",
-     "name": "健策",
-     "cap": 7249.8,
-     "signals": 3
-    },
-    {
-     "code": "3324",
-     "name": "雙鴻",
-     "cap": 744.6,
-     "signals": 1
-    }
-   ],
-   "rel20": -6.51,
-   "swing_members": 1,
-   "swing_need": 2,
-   "swing_strong": false
-  },
-  {
    "theme": "矽晶圓",
    "n": 3,
    "need": 2,
@@ -341,7 +248,7 @@
      "code": "6488",
      "name": "環球晶",
      "cap": 2767.3,
-     "signals": 1
+     "signals": 0
     },
     {
      "code": "5483",
@@ -358,6 +265,37 @@
    ],
    "rel20": 2.0,
    "swing_members": 0,
+   "swing_need": 2,
+   "swing_strong": false
+  },
+  {
+   "theme": "記憶體-控制器/模組",
+   "n": 3,
+   "need": 2,
+   "strong_members": 1,
+   "strong": false,
+   "top": [
+    {
+     "code": "8299",
+     "name": "群聯",
+     "cap": 3565.2,
+     "signals": 2
+    },
+    {
+     "code": "3260",
+     "name": "威剛",
+     "cap": 1204.8,
+     "signals": 3
+    },
+    {
+     "code": "4967",
+     "name": "十銓",
+     "cap": 207.5,
+     "signals": 1
+    }
+   ],
+   "rel20": 3.77,
+   "swing_members": 1,
    "swing_need": 2,
    "swing_strong": false
   },
@@ -478,7 +416,7 @@
      "code": "6213",
      "name": "聯茂",
      "cap": 1481.7,
-     "signals": 1
+     "signals": 0
     }
    ],
    "rel20": -10.36,
@@ -518,6 +456,37 @@
    "swing_strong": false
   },
   {
+   "theme": "IC設計-AI/ASIC",
+   "n": 3,
+   "need": 2,
+   "strong_members": 0,
+   "strong": false,
+   "top": [
+    {
+     "code": "2454",
+     "name": "聯發科",
+     "cap": 56413.1,
+     "signals": 2
+    },
+    {
+     "code": "3443",
+     "name": "創意",
+     "cap": 8637.1,
+     "signals": 1
+    },
+    {
+     "code": "3661",
+     "name": "世芯-KY",
+     "cap": 3564.4,
+     "signals": 2
+    }
+   ],
+   "rel20": 11.28,
+   "swing_members": 1,
+   "swing_need": 2,
+   "swing_strong": false
+  },
+  {
    "theme": "PCB(伺服器板)",
    "n": 3,
    "need": 2,
@@ -534,13 +503,13 @@
      "code": "3044",
      "name": "健鼎",
      "cap": 2533.4,
-     "signals": 1
+     "signals": 2
     },
     {
      "code": "2313",
      "name": "華通",
      "cap": 2202.4,
-     "signals": 1
+     "signals": 0
     }
    ],
    "rel20": -2.18,
@@ -615,7 +584,7 @@
      "code": "3450",
      "name": "聯鈞",
      "cap": 362.0,
-     "signals": 2
+     "signals": 1
     }
    ],
    "rel20": -14.06,
@@ -696,11 +665,42 @@
      "code": "6239",
      "name": "力成",
      "cap": 1434.8,
-     "signals": 1
+     "signals": 2
     }
    ],
    "rel20": -7.64,
    "swing_members": 0,
+   "swing_need": 2,
+   "swing_strong": false
+  },
+  {
+   "theme": "散熱模組/液冷",
+   "n": 3,
+   "need": 2,
+   "strong_members": 0,
+   "strong": false,
+   "top": [
+    {
+     "code": "3017",
+     "name": "奇鋐",
+     "cap": 9171.6,
+     "signals": 1
+    },
+    {
+     "code": "3653",
+     "name": "健策",
+     "cap": 7249.8,
+     "signals": 2
+    },
+    {
+     "code": "3324",
+     "name": "雙鴻",
+     "cap": 744.6,
+     "signals": 1
+    }
+   ],
+   "rel20": -6.51,
+   "swing_members": 1,
    "swing_need": 2,
    "swing_strong": false
   },
@@ -746,13 +746,13 @@
      "code": "6223",
      "name": "旺矽",
      "cap": 2895.3,
-     "signals": 2
+     "signals": 1
     },
     {
      "code": "6515",
      "name": "穎崴",
      "cap": 963.0,
-     "signals": 2
+     "signals": 1
     },
     {
      "code": "6510",
@@ -808,7 +808,7 @@
      "code": "2408",
      "name": "南亞科",
      "cap": 9315.6,
-     "signals": 1
+     "signals": 0
     },
     {
      "code": "2344",
@@ -839,7 +839,7 @@
      "code": "2337",
      "name": "旺宏",
      "cap": 1179.8,
-     "signals": 1
+     "signals": 2
     }
    ],
    "rel20": -6.22,
@@ -876,35 +876,6 @@
      "name": "晟銘電",
      "cap": 136.5,
      "signals": 4
-    }
-   ]
-  },
-  {
-   "data_date": "2026-12-24",
-   "theme": "記憶體-控制器/模組",
-   "kind": "daily",
-   "strong_members": 2,
-   "swing_members": 1,
-   "rel20": 3.77,
-   "n": 3,
-   "top": [
-    {
-     "code": "8299",
-     "name": "群聯",
-     "cap": 3565.2,
-     "signals": 3
-    },
-    {
-     "code": "3260",
-     "name": "威剛",
-     "cap": 1204.8,
-     "signals": 3
-    },
-    {
-     "code": "4967",
-     "name": "十銓",
-     "cap": 207.5,
-     "signals": 1
     }
    ]
   }
@@ -1859,7 +1830,7 @@
    "close": 178.5,
    "A": false,
    "B": false,
-   "C": true,
+   "C": false,
    "D": false,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -1874,7 +1845,7 @@
    "close": 157.0,
    "A": true,
    "B": true,
-   "C": false,
+   "C": true,
    "D": true,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -1889,7 +1860,7 @@
    "close": 225.0,
    "A": true,
    "B": true,
-   "C": false,
+   "C": true,
    "D": true,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -2009,7 +1980,7 @@
    "close": 59.4,
    "A": false,
    "B": false,
-   "C": false,
+   "C": true,
    "D": true,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -2174,7 +2145,7 @@
    "close": 785.0,
    "A": true,
    "B": false,
-   "C": false,
+   "C": true,
    "D": false,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -2219,7 +2190,7 @@
    "close": 40.7,
    "A": false,
    "B": true,
-   "C": false,
+   "C": true,
    "D": true,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -2324,7 +2295,7 @@
    "close": 128.0,
    "A": true,
    "B": true,
-   "C": false,
+   "C": true,
    "D": false,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -2399,7 +2370,7 @@
    "close": 53.1,
    "A": true,
    "B": true,
-   "C": false,
+   "C": true,
    "D": true,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -2474,7 +2445,7 @@
    "close": 270.0,
    "A": false,
    "B": false,
-   "C": true,
+   "C": false,
    "D": false,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -2609,7 +2580,7 @@
    "close": 89.2,
    "A": false,
    "B": false,
-   "C": false,
+   "C": true,
    "D": true,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -2654,7 +2625,7 @@
    "close": 62.0,
    "A": false,
    "B": true,
-   "C": true,
+   "C": false,
    "D": false,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -2669,7 +2640,7 @@
    "close": 3515.0,
    "A": false,
    "B": false,
-   "C": false,
+   "C": true,
    "D": true,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -2819,7 +2790,7 @@
    "close": 200.5,
    "A": true,
    "B": false,
-   "C": true,
+   "C": false,
    "D": false,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -2834,7 +2805,7 @@
    "close": 84.7,
    "A": false,
    "B": true,
-   "C": false,
+   "C": true,
    "D": false,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -2849,7 +2820,7 @@
    "close": 76.8,
    "A": false,
    "B": true,
-   "C": false,
+   "C": true,
    "D": false,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -2879,7 +2850,7 @@
    "close": 83.7,
    "A": false,
    "B": false,
-   "C": false,
+   "C": true,
    "D": false,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -3014,7 +2985,7 @@
    "close": 186.0,
    "A": false,
    "B": true,
-   "C": false,
+   "C": true,
    "D": false,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -3029,7 +3000,7 @@
    "close": 3870.0,
    "A": false,
    "B": false,
-   "C": true,
+   "C": false,
    "D": false,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -3119,7 +3090,7 @@
    "close": 124.0,
    "A": true,
    "B": true,
-   "C": false,
+   "C": true,
    "D": false,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -3224,7 +3195,7 @@
    "close": 437.0,
    "A": false,
    "B": false,
-   "C": false,
+   "C": true,
    "D": false,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -3299,7 +3270,7 @@
    "close": 482.0,
    "A": false,
    "B": false,
-   "C": false,
+   "C": true,
    "D": true,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -3314,7 +3285,7 @@
    "close": 125.5,
    "A": false,
    "B": false,
-   "C": true,
+   "C": false,
    "D": false,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -3329,7 +3300,7 @@
    "close": 42.45,
    "A": true,
    "B": false,
-   "C": true,
+   "C": false,
    "D": false,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -3404,7 +3375,7 @@
    "close": 103.0,
    "A": false,
    "B": false,
-   "C": true,
+   "C": false,
    "D": false,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -3494,7 +3465,7 @@
    "close": 81.3,
    "A": false,
    "B": true,
-   "C": true,
+   "C": false,
    "D": false,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -3569,7 +3540,7 @@
    "close": 248.5,
    "A": false,
    "B": false,
-   "C": true,
+   "C": false,
    "D": true,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -3629,7 +3600,7 @@
    "close": 566.0,
    "A": true,
    "B": false,
-   "C": false,
+   "C": true,
    "D": false,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -3719,7 +3690,7 @@
    "close": 4925.0,
    "A": false,
    "B": true,
-   "C": true,
+   "C": false,
    "D": true,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -3734,7 +3705,7 @@
    "close": 4125.0,
    "A": false,
    "B": true,
-   "C": true,
+   "C": false,
    "D": true,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -3914,7 +3885,7 @@
    "close": 36.15,
    "A": true,
    "B": false,
-   "C": true,
+   "C": false,
    "D": true,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -3959,7 +3930,7 @@
    "close": 121.5,
    "A": true,
    "B": true,
-   "C": true,
+   "C": false,
    "D": true,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -4079,7 +4050,7 @@
    "close": 127.5,
    "A": false,
    "B": true,
-   "C": false,
+   "C": true,
    "D": true,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -4124,7 +4095,7 @@
    "close": 213.0,
    "A": false,
    "B": false,
-   "C": true,
+   "C": false,
    "D": true,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -4214,7 +4185,7 @@
    "close": 69.0,
    "A": false,
    "B": true,
-   "C": false,
+   "C": true,
    "D": true,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -4244,7 +4215,7 @@
    "close": 46.15,
    "A": false,
    "B": false,
-   "C": true,
+   "C": false,
    "D": true,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -4274,7 +4245,7 @@
    "close": 592.0,
    "A": true,
    "B": true,
-   "C": true,
+   "C": false,
    "D": false,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -4289,7 +4260,7 @@
    "close": 16.8,
    "A": false,
    "B": true,
-   "C": false,
+   "C": true,
    "D": true,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -4304,7 +4275,7 @@
    "close": 130.5,
    "A": true,
    "B": true,
-   "C": false,
+   "C": true,
    "D": false,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -4334,7 +4305,7 @@
    "close": 77.2,
    "A": true,
    "B": false,
-   "C": false,
+   "C": true,
    "D": false,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -4394,7 +4365,7 @@
    "close": 193.5,
    "A": false,
    "B": true,
-   "C": true,
+   "C": false,
    "D": true,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -4409,7 +4380,7 @@
    "close": 123.0,
    "A": true,
    "B": false,
-   "C": false,
+   "C": true,
    "D": false,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -4439,7 +4410,7 @@
    "close": 407.5,
    "A": false,
    "B": false,
-   "C": true,
+   "C": false,
    "D": false,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -4484,7 +4455,7 @@
    "close": 189.0,
    "A": false,
    "B": false,
-   "C": false,
+   "C": true,
    "D": true,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -4709,7 +4680,7 @@
    "close": 23.2,
    "A": false,
    "B": true,
-   "C": false,
+   "C": true,
    "D": false,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -4739,7 +4710,7 @@
    "close": 182.0,
    "A": false,
    "B": false,
-   "C": true,
+   "C": false,
    "D": true,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -4769,7 +4740,7 @@
    "close": 2640.0,
    "A": false,
    "B": false,
-   "C": true,
+   "C": false,
    "D": true,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -4889,7 +4860,7 @@
    "close": 575.0,
    "A": true,
    "B": true,
-   "C": false,
+   "C": true,
    "D": true,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -4979,7 +4950,7 @@
    "close": 291.0,
    "A": false,
    "B": false,
-   "C": false,
+   "C": true,
    "D": false,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -5009,7 +4980,7 @@
    "close": 293.0,
    "A": false,
    "B": true,
-   "C": false,
+   "C": true,
    "D": false,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -5024,7 +4995,7 @@
    "close": 202.0,
    "A": false,
    "B": false,
-   "C": true,
+   "C": false,
    "D": false,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -5039,7 +5010,7 @@
    "close": 92.2,
    "A": false,
    "B": true,
-   "C": false,
+   "C": true,
    "D": false,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -5219,7 +5190,7 @@
    "close": 120.5,
    "A": false,
    "B": false,
-   "C": true,
+   "C": false,
    "D": false,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -5444,7 +5415,7 @@
    "close": 121.5,
    "A": true,
    "B": false,
-   "C": false,
+   "C": true,
    "D": false,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -5744,7 +5715,7 @@
    "close": 124.5,
    "A": false,
    "B": false,
-   "C": true,
+   "C": false,
    "D": true,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -5834,7 +5805,7 @@
    "close": 131.5,
    "A": true,
    "B": true,
-   "C": false,
+   "C": true,
    "D": true,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -5939,7 +5910,7 @@
    "close": 118.0,
    "A": false,
    "B": false,
-   "C": false,
+   "C": true,
    "D": false,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -5984,7 +5955,7 @@
    "close": 45.45,
    "A": true,
    "B": false,
-   "C": true,
+   "C": false,
    "D": null,
    "c_basis": "tdcc",
    "d_basis": null,
@@ -6074,7 +6045,7 @@
    "close": 119.0,
    "A": false,
    "B": false,
-   "C": true,
+   "C": false,
    "D": true,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -6134,7 +6105,7 @@
    "close": 387.0,
    "A": true,
    "B": false,
-   "C": true,
+   "C": false,
    "D": false,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -6149,7 +6120,7 @@
    "close": 256.5,
    "A": false,
    "B": false,
-   "C": false,
+   "C": true,
    "D": false,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -6314,7 +6285,7 @@
    "close": 83.1,
    "A": false,
    "B": false,
-   "C": true,
+   "C": false,
    "D": false,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -6419,7 +6390,7 @@
    "close": 134.0,
    "A": false,
    "B": false,
-   "C": true,
+   "C": false,
    "D": true,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -6464,7 +6435,7 @@
    "close": 34.85,
    "A": false,
    "B": false,
-   "C": false,
+   "C": true,
    "D": false,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -6584,7 +6555,7 @@
    "close": 40.35,
    "A": true,
    "B": false,
-   "C": true,
+   "C": false,
    "D": false,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -6734,7 +6705,7 @@
    "close": 2955.0,
    "A": false,
    "B": false,
-   "C": true,
+   "C": false,
    "D": true,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -6779,7 +6750,7 @@
    "close": 149.0,
    "A": true,
    "B": false,
-   "C": true,
+   "C": false,
    "D": true,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -6869,7 +6840,7 @@
    "close": 524.0,
    "A": false,
    "B": false,
-   "C": true,
+   "C": false,
    "D": false,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -6914,7 +6885,7 @@
    "close": 52.2,
    "A": false,
    "B": false,
-   "C": true,
+   "C": false,
    "D": true,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -6974,7 +6945,7 @@
    "close": 602.0,
    "A": false,
    "B": false,
-   "C": true,
+   "C": false,
    "D": true,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -7274,7 +7245,7 @@
    "close": 1175.0,
    "A": false,
    "B": false,
-   "C": true,
+   "C": false,
    "D": false,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -7319,7 +7290,7 @@
    "close": 70.0,
    "A": false,
    "B": false,
-   "C": true,
+   "C": false,
    "D": false,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -7379,7 +7350,7 @@
    "close": 145.0,
    "A": true,
    "B": false,
-   "C": false,
+   "C": true,
    "D": true,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -7424,7 +7395,7 @@
    "close": 48.4,
    "A": false,
    "B": false,
-   "C": true,
+   "C": false,
    "D": false,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -7499,7 +7470,7 @@
    "close": 83.0,
    "A": true,
    "B": true,
-   "C": true,
+   "C": false,
    "D": true,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -7514,7 +7485,7 @@
    "close": 221.5,
    "A": true,
    "B": true,
-   "C": true,
+   "C": false,
    "D": false,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
@@ -7529,7 +7500,7 @@
    "close": 1610.0,
    "A": true,
    "B": true,
-   "C": true,
+   "C": false,
    "D": false,
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",

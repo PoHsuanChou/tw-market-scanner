@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-25T09:31:08+00:00",
+  "run_at": "2026-12-25T16:44:55+00:00",
   "sources": {
     "twse_day": {
       "ok": true,
@@ -38,9 +38,9 @@
     },
     "tdcc": {
       "ok": true,
-      "rows": 4160,
-      "date": "2026-12-18",
-      "sum_mismatch": 49
+      "rows": 4164,
+      "date": "2026-12-24",
+      "sum_mismatch": 47
     },
     "twse_notice": {
       "ok": true
@@ -82,7 +82,7 @@
     "revenue_months": [
       "2026-11"
     ],
-    "tdcc_date": "2026-12-18"
+    "tdcc_date": "2026-12-24"
   },
   "adjust_new_events": 0
 }
