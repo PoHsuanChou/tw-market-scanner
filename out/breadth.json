@@ -1,13 +1,8 @@
 {
- "data_date": "2026-12-24",
+ "data_date": "2026-12-28",
  "new_highs": {
   "window": 250,
   "series": [
-   [
-    "2025-12-12",
-    51,
-    1852
-   ],
    [
     "2025-12-15",
     54,
@@ -1252,13 +1247,18 @@
     "2026-12-24",
     29,
     1912
+   ],
+   [
+    "2026-12-28",
+    15,
+    1912
    ]
   ]
  },
  "resilient": {
-  "date": "2026-12-24",
-  "bench_r20": -2.8,
-  "n_ranked": 270,
+  "date": "2026-12-28",
+  "bench_r20": -3.7,
+  "n_ranked": 274,
   "window": 20,
   "min_turnover_yi": 3.0,
   "rows": [
@@ -1266,226 +1266,226 @@
     "code": "7765",
     "name": "中華資安",
     "industry": "數位雲端",
-    "r20": 131.6,
-    "rel20": 134.5,
-    "turnover_yi": 56.8,
+    "r20": 120.6,
+    "rel20": 124.2,
+    "turnover_yi": 60.9,
     "rev_yoy": 30.0
-   },
-   {
-    "code": "5490",
-    "name": "同亨",
-    "industry": "電腦及週邊設備業",
-    "r20": 96.9,
-    "rel20": 99.7,
-    "turnover_yi": 4.6,
-    "rev_yoy": 57.0
    },
    {
     "code": "6245",
     "name": "立端",
     "industry": "通信網路業",
-    "r20": 96.8,
-    "rel20": 99.7,
-    "turnover_yi": 15.2,
+    "r20": 117.5,
+    "rel20": 121.2,
+    "turnover_yi": 16.9,
     "rev_yoy": 67.4
-   },
-   {
-    "code": "6690",
-    "name": "安碁資訊",
-    "industry": "數位雲端",
-    "r20": 91.8,
-    "rel20": 94.7,
-    "turnover_yi": 14.7,
-    "rev_yoy": 25.8
-   },
-   {
-    "code": "7714",
-    "name": "創泓科技",
-    "industry": "數位雲端",
-    "r20": 87.0,
-    "rel20": 89.9,
-    "turnover_yi": 6.1,
-    "rev_yoy": 64.3
    },
    {
     "code": "3529",
     "name": "力旺",
     "industry": "半導體業",
-    "r20": 86.3,
-    "rel20": 89.1,
-    "turnover_yi": 47.3,
+    "r20": 105.1,
+    "rel20": 108.8,
+    "turnover_yi": 50.9,
     "rev_yoy": 9.7
-   },
-   {
-    "code": "8234",
-    "name": "新漢",
-    "industry": "電腦及週邊設備業",
-    "r20": 85.3,
-    "rel20": 88.1,
-    "turnover_yi": 4.7,
-    "rev_yoy": 95.5
-   },
-   {
-    "code": "1795",
-    "name": "美時",
-    "industry": "生技醫療業",
-    "r20": 83.5,
-    "rel20": 86.3,
-    "turnover_yi": 6.0,
-    "rev_yoy": 184.9
-   },
-   {
-    "code": "6614",
-    "name": "資拓宏宇",
-    "industry": "數位雲端",
-    "r20": 73.5,
-    "rel20": 76.3,
-    "turnover_yi": 7.3,
-    "rev_yoy": 189.8
-   },
-   {
-    "code": "4576",
-    "name": "大銀微系統",
-    "industry": "電機機械",
-    "r20": 64.6,
-    "rel20": 67.4,
-    "turnover_yi": 19.0,
-    "rev_yoy": 84.0
-   },
-   {
-    "code": "3704",
-    "name": "合勤控",
-    "industry": "通信網路業",
-    "r20": 63.5,
-    "rel20": 66.4,
-    "turnover_yi": 11.7,
-    "rev_yoy": 78.5
    },
    {
     "code": "6416",
     "name": "瑞祺電通",
     "industry": "通信網路業",
-    "r20": 61.6,
-    "rel20": 64.5,
-    "turnover_yi": 10.0,
+    "r20": 86.1,
+    "rel20": 89.8,
+    "turnover_yi": 11.8,
     "rev_yoy": 61.8
+   },
+   {
+    "code": "5490",
+    "name": "同亨",
+    "industry": "電腦及週邊設備業",
+    "r20": 84.4,
+    "rel20": 88.0,
+    "turnover_yi": 5.0,
+    "rev_yoy": 57.0
+   },
+   {
+    "code": "8234",
+    "name": "新漢",
+    "industry": "電腦及週邊設備業",
+    "r20": 80.1,
+    "rel20": 83.7,
+    "turnover_yi": 5.2,
+    "rev_yoy": 95.5
+   },
+   {
+    "code": "6690",
+    "name": "安碁資訊",
+    "industry": "數位雲端",
+    "r20": 76.3,
+    "rel20": 80.0,
+    "turnover_yi": 15.5,
+    "rev_yoy": 25.8
+   },
+   {
+    "code": "6231",
+    "name": "系微",
+    "industry": "資訊服務業",
+    "r20": 75.6,
+    "rel20": 79.3,
+    "turnover_yi": 3.1,
+    "rev_yoy": 10.6
+   },
+   {
+    "code": "7714",
+    "name": "創泓科技",
+    "industry": "數位雲端",
+    "r20": 70.9,
+    "rel20": 74.6,
+    "turnover_yi": 6.3,
+    "rev_yoy": 64.3
+   },
+   {
+    "code": "6614",
+    "name": "資拓宏宇",
+    "industry": "數位雲端",
+    "r20": 65.4,
+    "rel20": 69.0,
+    "turnover_yi": 7.3,
+    "rev_yoy": 189.8
    },
    {
     "code": "5388",
     "name": "中磊",
     "industry": "通信網路業",
-    "r20": 60.6,
-    "rel20": 63.4,
-    "turnover_yi": 13.1,
+    "r20": 65.0,
+    "rel20": 68.6,
+    "turnover_yi": 16.8,
     "rev_yoy": 55.0
    },
    {
-    "code": "6166",
-    "name": "凌華",
-    "industry": "電腦及週邊設備業",
-    "r20": 60.1,
-    "rel20": 63.0,
-    "turnover_yi": 4.4,
-    "rev_yoy": 50.7
-   },
-   {
-    "code": "2359",
-    "name": "所羅門",
-    "industry": "其他電子業",
-    "r20": 59.5,
-    "rel20": 62.3,
-    "turnover_yi": 13.8,
-    "rev_yoy": 44.1
+    "code": "4576",
+    "name": "大銀微系統",
+    "industry": "電機機械",
+    "r20": 64.9,
+    "rel20": 68.6,
+    "turnover_yi": 20.0,
+    "rev_yoy": 84.0
    },
    {
     "code": "4540",
     "name": "全球傳動",
     "industry": "電機機械",
-    "r20": 53.9,
-    "rel20": 56.7,
-    "turnover_yi": 4.1,
+    "r20": 64.3,
+    "rel20": 68.0,
+    "turnover_yi": 5.5,
     "rev_yoy": 18.4
+   },
+   {
+    "code": "2359",
+    "name": "所羅門",
+    "industry": "其他電子業",
+    "r20": 63.1,
+    "rel20": 66.8,
+    "turnover_yi": 16.8,
+    "rev_yoy": 44.1
+   },
+   {
+    "code": "1795",
+    "name": "美時",
+    "industry": "生技醫療業",
+    "r20": 63.1,
+    "rel20": 66.8,
+    "turnover_yi": 6.9,
+    "rev_yoy": 184.9
+   },
+   {
+    "code": "3704",
+    "name": "合勤控",
+    "industry": "通信網路業",
+    "r20": 59.1,
+    "rel20": 62.7,
+    "turnover_yi": 12.3,
+    "rev_yoy": 78.5
+   },
+   {
+    "code": "6166",
+    "name": "凌華",
+    "industry": "電腦及週邊設備業",
+    "r20": 59.0,
+    "rel20": 62.7,
+    "turnover_yi": 4.8,
+    "rev_yoy": 50.7
    },
    {
     "code": "3596",
     "name": "智易",
     "industry": "通信網路業",
-    "r20": 53.5,
-    "rel20": 56.3,
-    "turnover_yi": 7.6,
+    "r20": 56.6,
+    "rel20": 60.2,
+    "turnover_yi": 8.5,
     "rev_yoy": 8.7
    },
    {
-    "code": "7767",
-    "name": "仁大資訊",
-    "industry": "資訊服務業",
-    "r20": 52.4,
-    "rel20": 55.2,
-    "turnover_yi": 5.5,
-    "rev_yoy": 145.6
+    "code": "8050",
+    "name": "廣積",
+    "industry": "電腦及週邊設備業",
+    "r20": 49.9,
+    "rel20": 53.6,
+    "turnover_yi": 4.5,
+    "rev_yoy": 235.3
    },
    {
     "code": "3029",
     "name": "零壹",
     "industry": "資訊服務業",
-    "r20": 49.1,
-    "rel20": 51.9,
-    "turnover_yi": 19.0,
+    "r20": 46.4,
+    "rel20": 50.1,
+    "turnover_yi": 19.4,
     "rev_yoy": 120.0
    },
    {
-    "code": "6697",
-    "name": "東捷資訊",
-    "industry": "資訊服務業",
-    "r20": 49.1,
-    "rel20": 51.9,
-    "turnover_yi": 3.5,
-    "rev_yoy": 23.1
+    "code": "2374",
+    "name": "佳能",
+    "industry": "光電業",
+    "r20": 46.2,
+    "rel20": 49.8,
+    "turnover_yi": 8.7,
+    "rev_yoy": 27.0
    },
    {
-    "code": "6263",
-    "name": "普萊德",
-    "industry": "通信網路業",
-    "r20": 46.3,
-    "rel20": 49.2,
-    "turnover_yi": 3.4,
-    "rev_yoy": 28.8
-   },
-   {
-    "code": "6285",
-    "name": "啟碁",
-    "industry": "通信網路業",
-    "r20": 44.3,
-    "rel20": 47.1,
-    "turnover_yi": 79.0,
-    "rev_yoy": 98.2
+    "code": "2464",
+    "name": "盟立",
+    "industry": "其他電子業",
+    "r20": 43.0,
+    "rel20": 46.6,
+    "turnover_yi": 51.4,
+    "rev_yoy": 109.9
    },
    {
     "code": "2049",
     "name": "上銀",
     "industry": "電機機械",
-    "r20": 42.7,
-    "rel20": 45.5,
-    "turnover_yi": 36.6,
+    "r20": 40.3,
+    "rel20": 44.0,
+    "turnover_yi": 39.5,
     "rev_yoy": 33.0
    },
    {
-    "code": "2471",
-    "name": "資通",
-    "industry": "資訊服務業",
-    "r20": 42.7,
-    "rel20": 45.5,
-    "turnover_yi": 24.2,
-    "rev_yoy": 1.8
+    "code": "6263",
+    "name": "普萊德",
+    "industry": "通信網路業",
+    "r20": 40.2,
+    "rel20": 43.9,
+    "turnover_yi": 3.7,
+    "rev_yoy": 28.8
    },
    {
-    "code": "7717",
-    "name": "萊德光電-KY",
-    "industry": "通信網路業",
-    "r20": 41.3,
-    "rel20": 44.1,
-    "turnover_yi": 12.6,
-    "rev_yoy": 104.4
+    "code": "6472",
+    "name": "保瑞",
+    "industry": "生技醫療業",
+    "r20": 37.8,
+    "rel20": 41.4,
+    "turnover_yi": 4.6,
+    "rev_yoy": 38.0
    }
   ]
  },
@@ -6519,124 +6519,76 @@
   "rule": "盤中最高比前一天收盤 ≥ +7%，收盤比最高掉 ≥ 4%，成交金額 ≥ 1 億",
   "rows": [
    {
-    "code": "7765",
-    "name": "中華資安",
-    "industry": "數位雲端",
-    "high_pct": 8.1,
-    "close_pct": 1.9,
-    "turnover_yi": 101.4
+    "code": "2464",
+    "name": "盟立",
+    "industry": "其他電子業",
+    "high_pct": 9.8,
+    "close_pct": 2.4,
+    "turnover_yi": 148.2
    },
    {
-    "code": "6416",
-    "name": "瑞祺電通",
-    "industry": "通信網路業",
-    "high_pct": 9.7,
-    "close_pct": 4.4,
-    "turnover_yi": 28.6
+    "code": "2359",
+    "name": "所羅門",
+    "industry": "其他電子業",
+    "high_pct": 7.4,
+    "close_pct": 0.4,
+    "turnover_yi": 60.7
    },
    {
-    "code": "3023",
-    "name": "信邦",
-    "industry": "電子零組件業",
+    "code": "6488",
+    "name": "環球晶",
+    "industry": "半導體業",
+    "high_pct": 7.8,
+    "close_pct": 1.5,
+    "turnover_yi": 47.5
+   },
+   {
+    "code": "4540",
+    "name": "全球傳動",
+    "industry": "電機機械",
     "high_pct": 10.0,
-    "close_pct": -1.7,
-    "turnover_yi": 19.9
+    "close_pct": 5.6,
+    "turnover_yi": 29.8
    },
    {
-    "code": "6472",
-    "name": "保瑞",
-    "industry": "生技醫療業",
-    "high_pct": 9.4,
-    "close_pct": 2.3,
-    "turnover_yi": 14.8
-   },
-   {
-    "code": "5490",
-    "name": "同亨",
-    "industry": "電腦及週邊設備業",
-    "high_pct": 7.2,
-    "close_pct": -4.7,
+    "code": "6811",
+    "name": "宏碁資訊",
+    "industry": "數位雲端",
+    "high_pct": 9.2,
+    "close_pct": -1.1,
     "turnover_yi": 8.7
    },
    {
-    "code": "7610",
-    "name": "聯友金屬-創",
-    "industry": "綠能環保",
-    "high_pct": 7.2,
-    "close_pct": 1.0,
-    "turnover_yi": 6.7
+    "code": "4510",
+    "name": "高鋒",
+    "industry": "電機機械",
+    "high_pct": 9.1,
+    "close_pct": 2.7,
+    "turnover_yi": 7.1
    },
    {
-    "code": "6752",
-    "name": "叡揚",
+    "code": "5212",
+    "name": "凌網",
     "industry": "資訊服務業",
-    "high_pct": 7.5,
-    "close_pct": -6.1,
-    "turnover_yi": 6.5
+    "high_pct": 8.2,
+    "close_pct": -7.3,
+    "turnover_yi": 6.1
    },
    {
-    "code": "8099",
-    "name": "大世科",
-    "industry": "資訊服務業",
-    "high_pct": 9.9,
-    "close_pct": 0.3,
-    "turnover_yi": 5.9
-   },
-   {
-    "code": "6426",
-    "name": "統新",
-    "industry": "通信網路業",
-    "high_pct": 7.9,
-    "close_pct": 3.3,
-    "turnover_yi": 5.5
-   },
-   {
-    "code": "7547",
-    "name": "碩網",
-    "industry": "數位雲端",
-    "high_pct": 9.9,
-    "close_pct": -2.1,
-    "turnover_yi": 4.6
-   },
-   {
-    "code": "6584",
-    "name": "南俊國際",
-    "industry": "電子零組件業",
-    "high_pct": 7.9,
-    "close_pct": -3.4,
-    "turnover_yi": 4.2
-   },
-   {
-    "code": "6423",
-    "name": "億而得",
-    "industry": "半導體業",
-    "high_pct": 7.1,
-    "close_pct": -3.7,
-    "turnover_yi": 3.8
-   },
-   {
-    "code": "6751",
-    "name": "智聯服務",
-    "industry": "資訊服務業",
-    "high_pct": 9.3,
-    "close_pct": -2.2,
-    "turnover_yi": 3.5
-   },
-   {
-    "code": "8272",
-    "name": "全景軟體",
-    "industry": "資訊服務業",
-    "high_pct": 10.0,
-    "close_pct": 0.5,
-    "turnover_yi": 3.1
-   },
-   {
-    "code": "5258",
-    "name": "虹堡",
+    "code": "2365",
+    "name": "昆盈",
     "industry": "電腦及週邊設備業",
-    "high_pct": 7.9,
-    "close_pct": -1.8,
-    "turnover_yi": 1.5
+    "high_pct": 8.0,
+    "close_pct": -2.7,
+    "turnover_yi": 4.9
+   },
+   {
+    "code": "6945",
+    "name": "圓祥生技",
+    "industry": "生技醫療業",
+    "high_pct": 9.8,
+    "close_pct": 1.7,
+    "turnover_yi": 2.0
    }
   ]
  },
