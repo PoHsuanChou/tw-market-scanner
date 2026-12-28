@@ -5720,7 +5720,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": -9.60264900662252,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "3455",
@@ -6200,7 +6200,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 67.16101694915255,
-   "flag": "notice"
+   "flag": "disposal"
   },
   {
    "code": "5230",
@@ -6770,7 +6770,7 @@
    "c_basis": "tdcc",
    "d_basis": "prev_month_yoy",
    "r20": 117.51025991792065,
-   "flag": ""
+   "flag": "notice"
   },
   {
    "code": "6263",
