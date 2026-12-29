@@ -2,7 +2,7 @@
 
 history/
   daily/YYYY-MM-DD.csv.gz     每檔股票一列：價量、法人、融資融券、產業名稱
-  revenue/YYYY-MM.csv.gz      每月營收（資料年月）；同月重跑會覆蓋，營收公布後才有的就是新檔
+  revenue/YYYY-MM.csv.gz      每月營收（資料年月）；同月重跑會合併，不會把這次沒抓到的公司洗掉
   tdcc/YYYY-MM-DD.csv.gz      集保股權分散（每週一份，檔名用集保的資料日期）
 
 缺值一律是空白（讀回來是 NaN），不是 0。
@@ -109,13 +109,13 @@ def write_all(root, data_date, day, margin, inst, profile, rev, ind_map, tdcc, i
     if "daily_kept_existing" not in out:
         df.to_csv(p, index=False, compression={"method": "gzip", "mtime": 0})
 
-    # 月營收：依資料年月存；同一個月只保留最新抓到的版本
+    # 月營收：依資料年月存；跟已經存的合併，不會因為這次少抓一個市場就把舊的洗掉
     by_ym = {}
     for code, r in rev.items():
         if r.get("ym"):
             by_ym.setdefault(r["ym"], []).append({"code": code, **r})
     for ym, rows in by_ym.items():
-        pd.DataFrame(rows).to_csv(_path(root, "revenue", f"{ym}.csv.gz"), index=False, compression={"method": "gzip", "mtime": 0})
+        upsert_revenue(root, ym, rows)
     out["revenue_months"] = sorted(by_ym)
 
     if tdcc:
@@ -124,6 +124,26 @@ def write_all(root, data_date, day, margin, inst, profile, rev, ind_map, tdcc, i
         tdf.to_csv(_path(root, "tdcc", f"{tdate}.csv.gz"), index=False, compression={"method": "gzip", "mtime": 0})
         out["tdcc_date"] = tdate
     return out
+
+
+def upsert_revenue(root, ym, rows):
+    """history/revenue/YYYY-MM.csv.gz：同一個月跟已存的合併，以公司代號為準。
+    - 這次沒抓到的公司保留原本的。每月 11 日前後上市、上櫃換月的時間不同，會有一次只抓到其中一個市場
+      （2026-11-11、12-11 因此把上櫃的 9、10 月整個洗掉）。
+    - 出表日期每天都會變。營收數字沒改的，保留第一次看到的日期（真正的可見日），改過的才用新日期。"""
+    p = _path(root, "revenue", f"{ym}.csv.gz")
+    new = {r["code"]: dict(r) for r in rows}
+    if os.path.exists(p):
+        old = pd.read_csv(p, dtype={"code": str, "published": str, "industry": str})
+        for r in old.astype(object).where(old.notna(), None).to_dict("records"):
+            n = new.get(r["code"])
+            if n is None:
+                new[r["code"]] = r
+            elif r.get("published") and n.get("published") and r["published"] < n["published"] and r.get("revenue") == n.get("revenue"):
+                n["published"] = r["published"]
+    df = pd.DataFrame([new[c] for c in sorted(new)])
+    df.to_csv(p, index=False, compression={"method": "gzip", "mtime": 0})
+    return len(df)
 
 
 def upsert_index(root, data_date, close):
