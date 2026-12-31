@@ -45,3 +45,4 @@
 {"tw_data_date":"2026-12-28","mode":"neutral","inputs":{"vix":14.82,"sox5":-4.29,"sox20":11.04,"nas5":3.14,"nas20":6.79},"us_asof":"2026-12-24","stale":false,"rules_version":"2026-11-13.1","recorded_at":"2026-12-28T09:36:22+00:00"}
 {"tw_data_date":"2026-12-29","mode":"neutral","inputs":{"vix":15.43,"sox5":-3.62,"sox20":6.95,"nas5":0.81,"nas20":3.98},"us_asof":"2026-12-28","stale":false,"rules_version":"2026-11-13.1","recorded_at":"2026-12-29T09:36:07+00:00"}
 {"tw_data_date":"2026-12-30","mode":"neutral","inputs":{"vix":15.55,"sox5":-4.85,"sox20":2.08,"nas5":-0.32,"nas20":1.87},"us_asof":"2026-12-29","stale":false,"rules_version":"2026-11-13.1","recorded_at":"2026-12-30T09:34:18+00:00"}
+{"tw_data_date":"2026-12-31","mode":"neutral","inputs":{"vix":16.82,"sox5":-1.77,"sox20":-3.96,"nas5":-0.07,"nas20":-0.28},"us_asof":"2026-12-30","stale":false,"rules_version":"2026-11-13.1","recorded_at":"2026-12-31T09:34:44+00:00"}
